@@ -1,0 +1,7 @@
+Praegusel hetkel on meile suureks probleemiks koostöö sujuvaks muutmine.
+Samuti saada aru, mida keegi võiks teha.
+Suureks mõtteks on veel see, et millest see leht üldse olla võiks.
+Ühesõnaga on kõik veel väga lahtine, aga arvan, et asjad sujuvad lõpuks.
+
+Minu arvates on suurimaks probleemiks idee, et millest leht teha. Võiks olla teemal,
+mis kõiki köidaks. Sel juhul on vast motivatsiooni panustada rohkem.
