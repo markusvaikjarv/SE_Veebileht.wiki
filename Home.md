@@ -3,9 +3,9 @@ Tutvustab Pythony ajalugu ja õpetab intallima Thonnyt. Samuti annab esimese ül
 Tiimi kuuluvad Markus Vaikjärv, Raiko Roosna ja Annika Tihamets.
 
 Töö jaotus:
-    * Markus - Üldine raamistik... ?
-    * Raiko - Pythoni tutvustus
-    * Annika - Sissejuhatus programmeerimisse
+* Markus - Üldine raamistik... ?
+* Raiko - Pythoni tutvustus
+* Annika - Sissejuhatus programmeerimisse
 
 Üldised raskused
 
