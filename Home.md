@@ -11,12 +11,12 @@ Töö jaotus:
 
 * Teema valik. Tundub, et see oli kõige suurem proovikivi siiani.
 * Koostöö loomine.
-* ....(lisada miskit juurde)
+*  ...(lisada miskit juurde)
 
 Mida õppisite
 
 * Kuidas kasutada git-i.
-*... (lisada juurde)
+* ... (lisada juurde)
 
 
 
