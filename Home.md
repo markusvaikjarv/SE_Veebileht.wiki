@@ -1,5 +1,6 @@
 Meie veebileht tutvustab Pythonit. T
 Tutvustab Pythony ajalugu ja õpetab intallima Thonnyt. Samuti annab esimese ülevaate, kuidas Pythonis kirjutada koodi ja millistest elementidest kood koosneb. Ühe sõnaga sisse juhatus programmeerimisse, kui inimene ei ole üldse kokku puutunud enne sellega.
+
 Tiimi kuuluvad Markus Vaikjärv, Raiko Roosna ja Annika Tihamets.
 
 Töö jaotus:
