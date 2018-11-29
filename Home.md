@@ -25,7 +25,7 @@ Mida õppisite
 
 ***
 Mõtted projekti alguses
-***
+
 Praegusel hetkel on meile suureks probleemiks koostöö sujuvaks muutmine.
 Samuti saada aru, mida keegi võiks teha.
 Suureks mõtteks on veel see, et millest see leht üldse olla võiks.
