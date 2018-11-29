@@ -1,10 +1,10 @@
-Meie veebileht tutvustab Pythonit. T
-Tutvustab Pythony ajalugu ja õpetab intallima Thonnyt. Samuti annab esimese ülevaate, kuidas Pythonis kirjutada koodi ja millistest elementidest kood koosneb. Ühe sõnaga sisse juhatus programmeerimisse, kui inimene ei ole üldse kokku puutunud enne sellega.
+Meie projekti eesmärgiks on valmis saada veebileht, mis tutvustab Pythonit. 
+Leht annab ülevaate Pythony ajaloost ja õpetab Thonny arenduskeskkonda paigaldama. Samuti annab see lugejale esimese ülevaate, kuidas Pythonis koodi kirjutada ning millistest elementidest Pythoni programm üldse koosneb. Ühesõnaga sissejuhatus programmeerimisse inimestele, kes pole varem ridagi koodi kirjutanud.
 
 Tiimi kuuluvad Markus Vaikjärv, Raiko Roosna ja Annika Tihamets.
 
 Töö jaotus:
-* Markus - Üldine raamistik... ?
+* Markus - Avaleht, üldine vahelehtede konstruktsioon
 * Raiko - Pythoni tutvustus
 * Annika - Sissejuhatus programmeerimisse
 
@@ -12,13 +12,11 @@ Töö jaotus:
 
 * Teema valik. Tundub, et see oli kõige suurem proovikivi siiani.
 * Koostöö loomine.
-*  ...(lisada miskit juurde)
 
 Mida õppisite
 
 * Kuidas kasutada git-i.
-* ... (lisada juurde)
-
+* Kuidas kirjutada HTML-i, CSS-i, JS-i.
 
 
 
