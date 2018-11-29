@@ -17,10 +17,14 @@ Mida õppisite
 
 * Kuidas kasutada git-i.
 * Kuidas kirjutada HTML-i, CSS-i, JS-i.
+* Kuidas üldse on veebileht ülesehitatud
+* Kuidas teha koostööd
 
 
 
 
+***
+Mõtted projekti alguses
 ***
 Praegusel hetkel on meile suureks probleemiks koostöö sujuvaks muutmine.
 Samuti saada aru, mida keegi võiks teha.
